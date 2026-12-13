@@ -30,7 +30,15 @@ header a.ig{margin-left:auto;font-size:13px;font-weight:500;color:var(--te);padd
 .hero h1{font-size:clamp(34px,9.5vw,48px)}
 .lead{padding:12px max(5vw,16px) 0;color:#4d4726;font-size:16px}
 .cta{display:flex;align-items:center;justify-content:center;gap:8px;margin:18px max(5vw,16px) 0;min-height:54px;border-radius:999px;background:var(--te);color:#fff;font-weight:600;font-size:16px;box-shadow:0 6px 18px rgba(193,93,34,.28)}
-.cta:focus-visible,.card:focus-visible,.room:focus-visible,.wa a:focus-visible{outline:3px solid var(--ol);outline-offset:3px}
+.cta svg{width:22px;height:22px}
+.promise{margin:10px max(5vw,16px) 0;text-align:center;font-size:14px;line-height:1.4;color:#5a5330}
+.copy{text-align:center;margin:6px max(5vw,16px) 0}
+.cp{background:none;border:0;color:var(--ol);font:500 14px Poppins,sans-serif;text-decoration:underline;text-underline-offset:3px;min-height:44px;padding:0 8px;cursor:pointer}
+.cpin{width:100%;font:16px Poppins,sans-serif;padding:10px 12px;border:1.5px solid var(--ol);border-radius:10px;background:#fff6ec;color:var(--ink)}
+[hidden]{display:none!important}
+.ok{display:block;font-size:13px;color:var(--te);font-weight:500;margin-top:4px}
+.cta2{display:flex;align-items:center;justify-content:center;gap:8px;margin:8px max(5vw,16px) 0;min-height:52px;border-radius:999px;border:1.5px solid var(--ol);color:var(--ol);font-weight:600;font-size:16px}
+.cta2:focus-visible,.cp:focus-visible,.cta:focus-visible,.card:focus-visible,.room:focus-visible,.wa a:focus-visible{outline:3px solid var(--ol);outline-offset:3px}
 
 section{padding:40px 0 0}
 .hd{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:0 max(5vw,16px) 14px}
@@ -65,6 +73,7 @@ section{padding:40px 0 0}
 .wa p{margin:10px 0 20px;color:#e9dcc4}
 .wa a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;border-radius:999px;background:var(--cr);color:var(--ol);font-weight:600}
 .wa svg{width:22px;height:22px}
+.wa .cp{color:var(--cr)}.wa .ok{color:#f3c9a8}.wa .copy{margin:8px 0 0}
 
 footer{background:var(--ol);color:#cfc3a6;padding:0 max(5vw,16px) 36px;font-size:13px;line-height:1.5}
 footer .in{max-width:528px;margin:0 auto;border-top:1px solid rgba(249,233,216,.18);padding-top:20px}
@@ -87,7 +96,10 @@ footer p{margin:0 0 10px}
   <div class="txt"><h1>Os achados do perfil, separados por cômodo</h1></div>
 </div>
 <p class="lead">Toque num cômodo e veja a lista com preço e estoque de hoje, direto no Mercado Livre.</p>
-<a class="cta" id="vitrine" href="https://www.mercadolivre.com.br/social/hb20260614140320" target="_blank" rel="noopener">Ver a vitrine inteira <span aria-hidden="true">→</span></a>
+<a class="cta" id="grupo-top" href="https://chat.whatsapp.com/KoHX2lOvOKl83B0kzFwV9m" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3 1 2.6 1.1 2.8.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>Entrar no Grupo VIP de achados</a>
+<p class="promise">Só achados de casa. Ninguém conversa, só chegam os avisos. Sai quando quiser.</p>
+<div class="copy"><button type="button" class="cp" data-l="https://chat.whatsapp.com/KoHX2lOvOKl83B0kzFwV9m">Não abriu? Copiar link do grupo</button><input class="cpin" readonly value="https://chat.whatsapp.com/KoHX2lOvOKl83B0kzFwV9m" aria-label="Link do grupo" hidden><span class="ok" hidden>Link copiado. Cole no WhatsApp e toque nele.</span></div>
+<a class="cta2" id="vitrine" href="https://www.mercadolivre.com.br/social/hb20260614140320" target="_blank" rel="noopener">Ver a vitrine inteira <span aria-hidden="true">→</span></a>
 
 <section id="posts">
   <div class="hd">
@@ -105,12 +117,13 @@ footer p{margin:0 0 10px}
 
 <div class="wa" id="grupo">
   <div class="in">
-    <h2>Achado bom acaba rápido</h2>
-    <p>No grupo do WhatsApp chegam os achados do dia e os produtos que baixaram de preço.</p>
+    <h2>Grupo VIP de achados</h2>
+    <p>Achado bom acaba rápido. No grupo chegam os achados de casa do dia, sem conversa e sem corrente. Sai quando quiser.</p>
     <a href="https://chat.whatsapp.com/KoHX2lOvOKl83B0kzFwV9m" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3 1 2.6 1.1 2.8.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>
-      Entrar no grupo
+      Entrar no Grupo VIP
     </a>
+    <div class="copy"><button type="button" class="cp lt" data-l="https://chat.whatsapp.com/KoHX2lOvOKl83B0kzFwV9m">Não abriu? Copiar link do grupo</button><input class="cpin" readonly value="https://chat.whatsapp.com/KoHX2lOvOKl83B0kzFwV9m" aria-label="Link do grupo" hidden><span class="ok" hidden>Link copiado. Cole no WhatsApp e toque nele.</span></div>
   </div>
 </div>
 <footer>
@@ -154,6 +167,7 @@ document.getElementById('grid').innerHTML=rooms.map(r=>'<a class="room'+(r.big?'
 const step=d=>{const c=row.querySelector('.card');row.scrollBy({left:d*(c?c.offsetWidth+12:260),behavior:'smooth'})};
 document.getElementById('prev').addEventListener('click',()=>step(-1));
 document.getElementById('next').addEventListener('click',()=>step(1));
+document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>{const box=b.parentElement,inp=box.querySelector('.cpin'),ok=box.querySelector('.ok');try{await navigator.clipboard.writeText(b.dataset.l);ok.hidden=false}catch(e){inp.hidden=false;inp.focus();inp.select();ok.textContent='Segure no link acima, copie e cole no WhatsApp.';ok.hidden=false}}));
 row.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
 }
 </script>
