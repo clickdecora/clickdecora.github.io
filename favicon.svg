@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Logo Click &amp; Decora">
+<circle cx="100" cy="100" r="100" fill="#c15d22"/><g transform="translate(9 6) scale(.91)">
+<g transform="translate(70 30)">
+ <path d="M14 8 C14 -2 34 -2 34 8 L34 16" fill="none" stroke="#f9e9d8" stroke-width="4" stroke-linecap="round"/>
+ <path d="M3 16 H45 L49 50 Q49 54 45 54 H3 Q-1 54 -1 50 Z" fill="#f9e9d8"/>
+ <path d="M24 44 C12 36 10 28 15 25 C19 22 23 25 24 28 C25 25 29 22 33 25 C38 28 36 36 24 44 Z" fill="#c15d22"/>
+ <path d="M38 34 L60 44 L51 47 L57 57 L53 59 L47 49 L41 55 Z" fill="#433e18" stroke="#f9e9d8" stroke-width="1.6" stroke-linejoin="round"/>
+ <path d="M52 22 L60 16 M56 30 L65 28 M48 16 L52 8" stroke="#f9e9d8" stroke-width="3" stroke-linecap="round"/>
+</g>
+<text x="88" y="120" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="700" font-size="34" fill="#f9e9d8">Click</text>
+<text x="144" y="118" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="700" font-size="32" fill="#433e18">&amp;</text>
+<text x="102" y="152" text-anchor="middle" font-family="'Kaushan Script', cursive" font-size="38" fill="#f9e9d8">Decora</text>
+<path d="M58 162 Q100 152 142 162" fill="none" stroke="#f9e9d8" stroke-width="2" stroke-linecap="round"/>
+<path d="M100 166 C96 163 95 160 97 159 C98.5 158 100 159 100 160 C100 159 101.5 158 103 159 C105 160 104 163 100 166 Z" fill="none" stroke="#f9e9d8" stroke-width="1.4"/>
+
+</g></svg>
